@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-01T04:30:00+09:00",
+  "site": {
+    "title": "쿠팡파트너스 SNS 현황판",
+    "shortTitle": "쿠파스 현황판",
+    "scheduleLabel": "화·금 09·13·17·21시",
+    "scheduleSub": "주 2일 · 하루 4회 발행",
+    "schedule": {
+      "weekdays": [2, 5],
+      "times": [9, 13, 17, 21]
+    },
+    "channels": [
+      { "key": "blog", "label": "네이버 블로그", "short": "블로그", "handle": "베컴NO7", "color": "#03c75a" },
+      { "key": "threads", "label": "스레드", "short": "스레드", "handle": "@lee_kh21", "color": "#111111" },
+      { "key": "instagram", "label": "인스타그램", "short": "인스타", "handle": "@lee_kh21", "color": "#d6249f" }
+    ],
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+  },
+  "categories": [
+    { "slug": "appliance", "label": "생활가전", "color": "#2563eb" },
+    { "slug": "it", "label": "IT 액세서리", "color": "#7c3aed" },
+    { "slug": "winter", "label": "겨울 침구·난방", "color": "#0891b2" },
+    { "slug": "kitchen", "label": "주방가전", "color": "#ea580c" },
+    { "slug": "health", "label": "건강·안마", "color": "#059669" },
+    { "slug": "car", "label": "자동차용품", "color": "#475569" }
+  ],
+  "posts": [
+    {
+      "id": "20261127-4",
+      "round": 6,
+      "dayRound": 4,
+      "date": "2026-11-27",
+      "time": "21:00",
+      "publishedAt": "2026-11-27T21:00:00+09:00",
+      "emoji": "🚗",
+      "product": "카템 3중 차단 마그네틱 성에방지 커버, 전차종, 1세트",
+      "category": "자동차용품",
+      "categorySlug": "car",
+      "spec": "165×125cm 대형 · 3중 차단 원단 · 마그네틱 고정 · 사계절 양면",
+      "listPrice": 14800,
+      "salePrice": 9500,
+      "discountPct": 35,
+      "note": "쿠팡 와우 쿠폰 적용 시 9,410원",
+      "reviews": "4,463개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/i1kJj5gh5w",
+        "blog": "https://blog.naver.com/beckhamno777/224495063594",
+        "threads": "https://www.threads.com/@lee_kh21/post/DgPpsRkkysh",
+        "instagram": "https://www.instagram.com/p/DgPqFUqE0IZ/"
+      },
+      "channels": { "blog": true, "threads": true, "instagram": true }
+    },
+    {
+      "id": "20261127-3",
+      "round": 5,
+      "dayRound": 3,
+      "date": "2026-11-27",
+      "time": "17:00",
+      "publishedAt": "2026-11-27T17:00:00+09:00",
+      "emoji": "💆",
+      "product": "릴렉스파 목어깨 마사지기 3D텐션 목어깨 안마기, 파란색, J230",
+      "category": "건강·안마",
+      "categorySlug": "health",
+      "spec": "3D 텐션 주무름 · 온열 · 무선 충전식 · 10분 자동 종료",
+      "listPrice": 59900,
+      "salePrice": 35370,
+      "discountPct": 40,
+      "note": "쿠팡 와우 할인가 · 평점 4.5",
+      "reviews": "5,500개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/i03yOY7YwC",
+        "blog": "https://blog.naver.com/beckhamno777/224494812099",
+        "threads": "https://www.threads.com/@lee_kh21/post/DgPOPRlE9yy",
+        "instagram": "https://www.instagram.com/p/DgPOjPjk7DZ/"
+      },
+      "channels": { "blog": true, "threads": true, "instagram": true }
+    },
+    {
+      "id": "20261127-2",
+      "round": 4,
+      "dayRound": 2,
+      "date": "2026-11-27",
+      "time": "13:00",
+      "publishedAt": "2026-11-27T13:00:00+09:00",
+      "emoji": "🍳",
+      "product": "쿠첸 에어프라이어 5L, COV-D050I, 아이보리",
+      "category": "주방가전",
+      "categorySlug": "kitchen",
+      "spec": "5L 바스켓형 · 다이얼식 · 테프론 코팅 바스켓",
+      "listPrice": 125820,
+      "salePrice": 65550,
+      "discountPct": 47,
+      "note": "와우 쿠폰 적용 시 58,990원(53%)",
+      "reviews": "2,860개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/i0MpR69d9w",
+        "blog": "https://blog.naver.com/beckhamno777/224494494872",
+        "threads": "https://www.threads.com/@lee_kh21/post/DgOzRqyE5VB",
+        "instagram": "https://www.instagram.com/p/DgOzm1-E4_f/"
+      },
+      "channels": { "blog": true, "threads": true, "instagram": true }
+    },
+    {
+      "id": "20261127-1",
+      "round": 3,
+      "dayRound": 1,
+      "date": "2026-11-27",
+      "time": "09:00",
+      "publishedAt": "2026-11-27T09:00:00+09:00",
+      "emoji": "🛏️",
+      "product": "한일의료기 탄소열선 고급 전기요 HL-D205, 북극곰, L (135×180cm)",
+      "category": "겨울 침구·난방",
+      "categorySlug": "winter",
+      "spec": "탄소(카본) 열선 · 135×180cm · 170W · 세탁 가능 · KC 인증",
+      "listPrice": 82300,
+      "salePrice": 29350,
+      "discountPct": 64,
+      "note": "내일 새벽 도착 · 무료반품",
+      "reviews": "78,452개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/i0vgu2pbJA",
+        "blog": "https://blog.naver.com/beckhamno777/224494153693",
+        "threads": "https://www.threads.com/@lee_kh21/post/DgOYdR-E6fu",
+        "instagram": "https://www.instagram.com/p/DgOY1W6E6ev/"
+      },
+      "channels": { "blog": true, "threads": true, "instagram": true }
+    },
+    {
+      "id": "20261126-2",
+      "round": 2,
+      "dayRound": 2,
+      "date": "2026-11-26",
+      "time": "13:00",
+      "publishedAt": "2026-11-26T13:00:00+09:00",
+      "emoji": "🔋",
+      "product": "삼성전자 45W 보조배터리 20,000mAh EB-P4520XUEGKR (C타입 케이블 포함)",
+      "category": "IT 액세서리",
+      "categorySlug": "it",
+      "spec": "20,000mAh · 45W PD PPS 초고속충전 · USB-C 3포트 · 0.3m 케이블",
+      "listPrice": 156170,
+      "salePrice": 42730,
+      "discountPct": 72,
+      "note": "로켓배송 · 내일 도착",
+      "reviews": "5,395개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/iY7Bp5VsvQ",
+        "blog": "https://blog.naver.com/beckhamno777/224492963171",
+        "threads": "https://www.threads.com/@lee_kh21/post/DgMN948k-0T",
+        "instagram": "https://www.instagram.com/p/DgMORAnk7EV/"
+      },
+      "channels": { "blog": true, "threads": true, "instagram": true }
+    },
+    {
+      "id": "20261126-1",
+      "round": 1,
+      "dayRound": 1,
+      "date": "2026-11-26",
+      "time": "09:00",
+      "publishedAt": "2026-11-26T09:00:00+09:00",
+      "emoji": "💧",
+      "product": "홈플래닛 초음파 가습기 4L, RD210, 화이트",
+      "category": "생활가전",
+      "categorySlug": "appliance",
+      "spec": "초음파식 · 4L · 최대 16시간 가습 · 상부급수식 · 다이얼 조절",
+      "listPrice": 49500,
+      "salePrice": 22800,
+      "discountPct": 53,
+      "note": "로켓배송 · 무료배송",
+      "reviews": "5.1만 개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/iYQwyVvw1k",
+        "blog": "https://blog.naver.com/beckhamno777/224492604707",
+        "threads": "https://www.threads.com/@lee_kh21/post/DgLy612k3to",
+        "instagram": "https://www.instagram.com/p/DgLzPfZEwJl/"
+      },
+      "channels": { "blog": true, "threads": true, "instagram": true }
+    }
+  ]
+}
