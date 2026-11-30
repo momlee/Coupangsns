@@ -3,6 +3,7 @@
 쿠팡파트너스 SNS 자동 발행(네이버 블로그 `베컴NO7` · 스레드 `@lee_kh21` · 인스타그램 `@lee_kh21`)의
 회차별 상품·가격·링크를 한 화면에서 보는 iPhone용 PWA 현황판입니다.
 
+- 저장소: https://github.com/momlee/Coupangsns
 - 라이브: Netlify에 연결하면 `https://<site>.netlify.app` (연결 후 주소 기입)
 - 발행 일정: **화·금 09:00 · 13:00 · 17:00 · 21:00** (주 2일, 하루 4회)
 - 현재 수록: 6회차 (2026-11-26 1~2회차, 2026-11-27 1~4회차)
@@ -88,7 +89,7 @@ Netlify는 `main` 브랜치 push를 감지해 자동 배포합니다(수 초).
 ### Netlify 연결 (사용자 1회)
 
 1. https://app.netlify.com/start → **Import an existing project** → **GitHub**
-2. `momlee/coupang-sns-dashboard` 선택 (비공개 저장소는 GitHub 권한 승인 필요)
+2. `momlee/Coupangsns` 선택 (비공개로 바꿀 경우 GitHub 권한 승인 필요)
 3. Build command 비움 / Publish directory `.` → **Deploy**
 4. 발급된 `https://....netlify.app` 주소를 iPhone Safari로 열기
 
