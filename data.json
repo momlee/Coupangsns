@@ -1,31 +1,117 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T04:30:00+09:00",
+  "updatedAt": "2026-12-01T09:16:00+09:00",
   "site": {
     "title": "쿠팡파트너스 SNS 현황판",
     "shortTitle": "쿠파스 현황판",
-    "scheduleLabel": "화·금 09·13·17·21시",
-    "scheduleSub": "주 2일 · 하루 4회 발행",
+    "scheduleLabel": "화·금·토·일 09·13·17·21시",
+    "scheduleSub": "주 4일 · 하루 4회 발행",
     "schedule": {
-      "weekdays": [2, 5],
-      "times": [9, 13, 17, 21]
+      "weekdays": [
+        2,
+        5,
+        6,
+        0
+      ],
+      "times": [
+        9,
+        13,
+        17,
+        21
+      ]
     },
     "channels": [
-      { "key": "blog", "label": "네이버 블로그", "short": "블로그", "handle": "베컴NO7", "color": "#03c75a" },
-      { "key": "threads", "label": "스레드", "short": "스레드", "handle": "@lee_kh21", "color": "#111111" },
-      { "key": "instagram", "label": "인스타그램", "short": "인스타", "handle": "@lee_kh21", "color": "#d6249f" }
+      {
+        "key": "blog",
+        "label": "네이버 블로그",
+        "short": "블로그",
+        "handle": "베컴NO7",
+        "color": "#03c75a"
+      },
+      {
+        "key": "threads",
+        "label": "스레드",
+        "short": "스레드",
+        "handle": "@lee_kh21",
+        "color": "#111111"
+      },
+      {
+        "key": "instagram",
+        "label": "인스타그램",
+        "short": "인스타",
+        "handle": "@lee_kh21",
+        "color": "#d6249f"
+      }
     ],
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "categories": [
-    { "slug": "appliance", "label": "생활가전", "color": "#2563eb" },
-    { "slug": "it", "label": "IT 액세서리", "color": "#7c3aed" },
-    { "slug": "winter", "label": "겨울 침구·난방", "color": "#0891b2" },
-    { "slug": "kitchen", "label": "주방가전", "color": "#ea580c" },
-    { "slug": "health", "label": "건강·안마", "color": "#059669" },
-    { "slug": "car", "label": "자동차용품", "color": "#475569" }
+    {
+      "slug": "appliance",
+      "label": "생활가전",
+      "color": "#2563eb"
+    },
+    {
+      "slug": "it",
+      "label": "IT 액세서리",
+      "color": "#7c3aed"
+    },
+    {
+      "slug": "winter",
+      "label": "겨울 침구·난방",
+      "color": "#0891b2"
+    },
+    {
+      "slug": "kitchen",
+      "label": "주방가전",
+      "color": "#ea580c"
+    },
+    {
+      "slug": "health",
+      "label": "건강·안마",
+      "color": "#059669"
+    },
+    {
+      "slug": "car",
+      "label": "자동차용품",
+      "color": "#475569"
+    },
+    {
+      "slug": "bath",
+      "label": "욕실·청소용품",
+      "color": "#0d9488"
+    }
   ],
   "posts": [
+    {
+      "id": "20261201-1",
+      "round": 7,
+      "dayRound": 1,
+      "date": "2026-12-01",
+      "time": "09:00",
+      "publishedAt": "2026-12-01T09:00:00+09:00",
+      "emoji": "🚿",
+      "product": "코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입, 1개, 실버",
+      "category": "욕실·청소용품",
+      "categorySlug": "bath",
+      "spec": "헤드 6.5cm·길이 22cm · 절수분사 · 수압상승 기능 · 필터 2개입",
+      "listPrice": 10000,
+      "salePrice": 6290,
+      "discountPct": 37,
+      "note": "리필 10p 7,480원 별도 판매",
+      "reviews": "20,356개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/i68Yy2yOD6",
+        "blog": "https://blog.naver.com/beckhamno777/224499300739",
+        "threads": "https://www.threads.com/@lee_kh21/post/DgYqe7RE88e",
+        "instagram": "https://www.instagram.com/p/DgYq0QgE14a/"
+      },
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
+    },
     {
       "id": "20261127-4",
       "round": 6,
@@ -49,7 +135,11 @@
         "threads": "https://www.threads.com/@lee_kh21/post/DgPpsRkkysh",
         "instagram": "https://www.instagram.com/p/DgPqFUqE0IZ/"
       },
-      "channels": { "blog": true, "threads": true, "instagram": true }
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
     },
     {
       "id": "20261127-3",
@@ -74,7 +164,11 @@
         "threads": "https://www.threads.com/@lee_kh21/post/DgPOPRlE9yy",
         "instagram": "https://www.instagram.com/p/DgPOjPjk7DZ/"
       },
-      "channels": { "blog": true, "threads": true, "instagram": true }
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
     },
     {
       "id": "20261127-2",
@@ -99,7 +193,11 @@
         "threads": "https://www.threads.com/@lee_kh21/post/DgOzRqyE5VB",
         "instagram": "https://www.instagram.com/p/DgOzm1-E4_f/"
       },
-      "channels": { "blog": true, "threads": true, "instagram": true }
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
     },
     {
       "id": "20261127-1",
@@ -124,7 +222,11 @@
         "threads": "https://www.threads.com/@lee_kh21/post/DgOYdR-E6fu",
         "instagram": "https://www.instagram.com/p/DgOY1W6E6ev/"
       },
-      "channels": { "blog": true, "threads": true, "instagram": true }
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
     },
     {
       "id": "20261126-2",
@@ -149,7 +251,11 @@
         "threads": "https://www.threads.com/@lee_kh21/post/DgMN948k-0T",
         "instagram": "https://www.instagram.com/p/DgMORAnk7EV/"
       },
-      "channels": { "blog": true, "threads": true, "instagram": true }
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
     },
     {
       "id": "20261126-1",
@@ -174,7 +280,11 @@
         "threads": "https://www.threads.com/@lee_kh21/post/DgLy612k3to",
         "instagram": "https://www.instagram.com/p/DgLzPfZEwJl/"
       },
-      "channels": { "blog": true, "threads": true, "instagram": true }
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
     }
   ]
 }
