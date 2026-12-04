@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-04T17:21:00+09:00",
+ "updatedAt": "2026-12-04T21:22:00+09:00",
  "site": {
   "title": "쿠팡파트너스 SNS 현황판",
   "shortTitle": "쿠파스 현황판",
@@ -95,9 +95,43 @@
    "slug": "food",
    "label": "식품·커피",
    "color": "#b45309"
+  },
+  {
+   "slug": "living",
+   "label": "생활·수납",
+   "color": "#a855f7"
   }
  ],
  "posts": [
+  {
+   "id": "20261204-4",
+   "round": 14,
+   "dayRound": 4,
+   "date": "2026-12-04",
+   "time": "21:00",
+   "publishedAt": "2026-12-04T21:20:00+09:00",
+   "emoji": "🧺",
+   "product": "코멧 이동접이식 빨래건조대 특대형, 혼합색상, 1개",
+   "category": "생활·수납",
+   "categorySlug": "living",
+   "spec": "3단 스탠드형 · 펼친 크기 1460×640×1405mm · 스테인리스 봉 · 바퀴 4개 이동접이식 · 양날개 확장",
+   "listPrice": 54900,
+   "salePrice": 24890,
+   "discountPct": 54,
+   "note": "내일(토) 12/5 도착 · 무료배송·무료반품 · 쿠페이 머니 최대 249원 적립",
+   "reviews": "32,180개",
+   "links": {
+    "coupang": "https://link.coupang.com/a/jcW5MxxoBg",
+    "blog": "https://blog.naver.com/beckhamno777/224504433383",
+    "threads": "https://www.threads.com/@lee_kh21/post/Dghr1Bnk5DM",
+    "instagram": "https://www.instagram.com/p/DghsYqCk4v1/"
+   },
+   "channels": {
+    "blog": true,
+    "threads": true,
+    "instagram": true
+   }
+  },
   {
    "id": "20261204-3",
    "round": 13,
