@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T21:16:00+09:00",
+  "updatedAt": "2026-12-04T09:26:00+09:00",
   "site": {
     "title": "쿠팡파트너스 SNS 현황판",
     "shortTitle": "쿠파스 현황판",
@@ -98,6 +98,35 @@
     }
   ],
   "posts": [
+    {
+      "id": "20261204-1",
+      "round": 11,
+      "dayRound": 1,
+      "date": "2026-12-04",
+      "time": "09:00",
+      "publishedAt": "2026-12-04T09:24:00+09:00",
+      "emoji": "🔥",
+      "product": "홈플래닛 PTC 타워 리모컨 온풍기, DQ2133R, 화이트",
+      "category": "생활가전",
+      "categorySlug": "appliance",
+      "spec": "PTC 세라믹 히터 2,000W · 2단 온풍+송풍 · 좌우 회전 · 타이머 최대 7시간",
+      "listPrice": 111000,
+      "salePrice": 39990,
+      "discountPct": 63,
+      "note": "로켓 새벽도착 · 무료배송·무료반품 · 1.55kg",
+      "reviews": "7,109개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/jb7GfnMsUu",
+        "blog": "https://blog.naver.com/beckhamno777/224503583612",
+        "threads": "https://www.threads.com/@lee_kh21/post/DggZ1tmk0DG",
+        "instagram": "https://www.instagram.com/p/DggaL3yE5Wa/"
+      },
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
+    },
     {
       "id": "20261201-4",
       "round": 10,
