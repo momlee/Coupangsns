@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T17:25:00+09:00",
+  "updatedAt": "2026-12-05T21:30:00+09:00",
   "site": {
     "title": "쿠팡파트너스 SNS 현황판",
     "shortTitle": "쿠파스 현황판",
@@ -105,9 +105,43 @@
       "slug": "stationery",
       "label": "문구·다이어리",
       "color": "#9d174d"
+    },
+    {
+      "slug": "camping",
+      "label": "캠핑·아웃도어",
+      "color": "#15803d"
     }
   ],
   "posts": [
+    {
+      "id": "20261205-4",
+      "round": 18,
+      "dayRound": 4,
+      "date": "2026-12-05",
+      "time": "21:00",
+      "publishedAt": "2026-12-05T21:30:00+09:00",
+      "emoji": "🏕️",
+      "product": "스위스마운틴 어웨이 4패널 캠핑 랜턴, 1개, 탄베이지",
+      "category": "캠핑·아웃도어",
+      "categorySlug": "camping",
+      "spec": "4패널 접이식(펼치면 4면 확산·상단 고리) · 접은 크기 57×57×205mm · 160g · ABS · USB(C타입) 충전 · 보관파우치+카라비너 기본",
+      "listPrice": 49800,
+      "salePrice": 29800,
+      "discountPct": 40,
+      "note": "AWAY 4패널 · 무료배송·무료반품 · 내일(12/6) 도착 · KC XU101632-19003A · (주)블루초이스",
+      "reviews": "242개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/jeCfh6Cidg",
+        "blog": "https://blog.naver.com/beckhamno777/224505408527",
+        "threads": "https://www.threads.com/@lee_kh21/post/DgkRPBNE2Ni",
+        "instagram": "https://www.instagram.com/p/DgkRfrfk61l/"
+      },
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
+    },
     {
       "id": "20261205-3",
       "round": 17,
