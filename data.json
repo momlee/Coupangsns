@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T21:30:00+09:00",
+  "updatedAt": "2026-12-06T09:52:00+09:00",
   "site": {
     "title": "쿠팡파트너스 SNS 현황판",
     "shortTitle": "쿠파스 현황판",
@@ -113,6 +113,35 @@
     }
   ],
   "posts": [
+    {
+      "id": "20261206-1",
+      "round": 19,
+      "dayRound": 1,
+      "date": "2026-12-06",
+      "time": "09:00",
+      "publishedAt": "2026-12-06T09:52:00+09:00",
+      "emoji": "🛏️",
+      "product": "듀플렉스 히팅 전기요, 아이보리, SS(1050 x 1800 mm)",
+      "category": "겨울 침구·난방",
+      "categorySlug": "winter",
+      "spec": "SS 1050×1800mm · 소비전력 150W · 타이머 있음 · 과열방지 · 세탁 가능 · 색상 아이보리/차콜 · Q(1350×1800) 옵션",
+      "listPrice": 192000,
+      "salePrice": 52600,
+      "discountPct": 72,
+      "note": "Q 사이즈 +10,200원 · 차콜 +200원 · 무료배송·무료반품 · 내일(12/7) 새벽 7시 전 도착",
+      "reviews": "2,149개",
+      "links": {
+        "coupang": "https://link.coupang.com/a/jfrYTbLXuC",
+        "blog": "https://blog.naver.com/beckhamno777/224505772389",
+        "threads": "https://www.threads.com/@lee_kh21/post/DglmdUAE1HJ",
+        "instagram": "https://www.instagram.com/p/Dglm2sgE5OY/"
+      },
+      "channels": {
+        "blog": true,
+        "threads": true,
+        "instagram": true
+      }
+    },
     {
       "id": "20261205-4",
       "round": 18,
